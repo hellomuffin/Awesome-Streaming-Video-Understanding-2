@@ -36,6 +36,7 @@ In offline video understanding, the system first obtains the entire video (all f
 
 | Name               | Paper                                                        | Date    | Link                                                         | Venue        |
 | ------------------ | ------------------------------------------------------------ | ------- | ------------------------------------------------------------ | ------------ |
+| IVG-Bench          | [Interactive Visual Gym: Evaluating Visual Assistants with Simulated Human Users in Interactive Worlds](https://arxiv.org/abs/2611.08286) | 11/2026 | [Link](https://github.com/SalesforceAIResearch/Interactive-Visual-Gym) | ICLR 2027    |
 | ODV-Bench          | [StreamForest: Efficient Online Video Understanding with Persistent Event Memory](https://arxiv.org/pdf/2509.24871) | 09/2025 | [Link](https://huggingface.co/datasets/MCG-NJU/ODV-Bench)    | NeurIPS 2025 |
 | OST-Bench          | [OST-Bench: Evaluating the Capabilities of MLLMs in Online Spatio-temporal Scene Understanding](https://arxiv.org/pdf/2507.07984) | 07/2025 | [Link](https://rbler1234.github.io/OSTBench.github.io/)      | NeurIPS 2025 |
 | ProactiveVideoQA   | [ProactiveVideoQA: A Comprehensive Benchmark Evaluating Proactive Interactions in Video Large Language Models](https://arxiv.org/abs/2507.09313v2) | 07/2025 | [Link](https://github.com/yellow-binary-tree/ProactiveVideoQA?tab=readme-ov-file) | arXiv        |
